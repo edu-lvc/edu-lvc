@@ -2,7 +2,7 @@
 
 **Software Engineer · .NET, C#, Rust & SQL Server · Application Security · Open Source**
 
-I develop enterprise software, automate processes and integrate systems, treating security as part of development. I also contribute to production open source projects: **48 merged pull requests**, 37 of them in [Elsa Workflows](https://github.com/elsa-workflows/elsa-core), a workflow engine for .NET.
+I develop enterprise software, automate processes and integrate systems, treating security as part of development. I also contribute to production open source projects: **52 merged pull requests**, 37 of them in [Elsa Workflows](https://github.com/elsa-workflows/elsa-core), a workflow engine for .NET.
 
 <p>
   <a href="https://eduardo-felipe-jurado.amplify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-FF9900?style=for-the-badge" alt="Portfolio" /></a>
@@ -54,14 +54,14 @@ Structured public API for Panama's official fuel prices, which are currently spr
 
 ## Open Source Contributions
 
-**48 pull requests merged and 6 open**, as of December 29, 2026.
+**52 pull requests merged and 5 open**, as of December 29, 2026.
 
 | Project | What it is | Merged | Open |
 |---|---|:---:|:---:|
 | [Elsa Workflows](https://github.com/elsa-workflows/elsa-core) | Workflow engine for .NET | **37** | 3 |
 | [Claupet](https://github.com/darrenarauz21/claupet) | Desktop app for working with several coding agents | **8** | – |
 | [D-NvrVisorHD](https://github.com/007UnknownUsername77/D-NvrVisorHD) | Camera and NVR viewer | **2** | – |
-| [Esclusas](https://github.com/enderyun/esclusas) | Civic registry of data breaches affecting people in Panama | **1** | 1 |
+| [Esclusas](https://github.com/enderyun/esclusas) | Civic registry of data breaches affecting people in Panama | **5** | – |
 | [ASP.NET Core](https://github.com/dotnet/aspnetcore) | Microsoft's web framework for .NET | – | 1 |
 | [GLPI](https://github.com/glpi-project/glpi) | IT service management platform | – | 1 |
 
@@ -149,6 +149,10 @@ Contributor with write access to this project by Darren Araúz.
 ### Esclusas
 
 - [#12](https://github.com/enderyun/esclusas/pull/12) Guide for people affected by a breach, case tracking, sectors and annual report
+- [#15](https://github.com/enderyun/esclusas/pull/15) Explains what a breach notice must say under Panamanian regulation
+- [#16](https://github.com/enderyun/esclusas/pull/16) Letter template to ask an entity about an incident
+- [#17](https://github.com/enderyun/esclusas/pull/17) Guide for entities that suffer a breach
+- [#18](https://github.com/enderyun/esclusas/pull/18) Personal list of entities to follow
 
 ### D-NvrVisorHD
 
@@ -162,7 +166,6 @@ Contributor with write access to this project by Darren Araúz.
 - **Elsa Workflows** [#9209](https://github.com/elsa-workflows/elsa-core/pull/9209): HTTP 401 instead of 200 for invalid credentials.
 - **Elsa Workflows** [#9575](https://github.com/elsa-workflows/elsa-core/pull/9575): remaining GitHub Actions pinned to full commit SHAs.
 - **Elsa Workflows** [#9577](https://github.com/elsa-workflows/elsa-core/pull/9577): Object and Json expressions use the host's serializer options.
-- **Esclusas** [#15](https://github.com/enderyun/esclusas/pull/15): explains what a breach notice must say.
 
 [See all my pull requests on GitHub →](https://github.com/search?q=author%3Aedu-lvc+type%3Apr+is%3Apublic&type=pullrequests)
 
